@@ -1,0 +1,20 @@
+{
+  "name": "palabra_ai",
+  "package": "palabra-ai",
+  "version": "1.0.0",
+  "title": "مكتبة palabra_ai للغة APL",
+  "description": "مكتبة palabra_ai للغة APL. كلمات عربية للغة APL تلف حزمة palabra_ai.",
+  "entry": "palabra_ai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "palabra-ai"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "palabra_ai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-palabra_ai"
+}
